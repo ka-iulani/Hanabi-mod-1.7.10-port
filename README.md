@@ -1,5 +1,5 @@
 # Hanabi mod 1.7.10 port
-![A gif of a village at night with fireworks in the background, showcasing the different kinds of fireworks of the mod.]([https://cdn.modrinth.com/data/cached_images/64e63714192fff971ddfcb738afab67ce5981499.gif](https://media.forgecdn.net/attachments/description/1843335/description_17d11467-1275-49d1-bde9-581b5a9bcd50.gif))<br>
+![A gif of a village at night with fireworks in the background, showcasing the different kinds of fireworks of the mod.](https://media.forgecdn.net/attachments/description/1843335/description_17d11467-1275-49d1-bde9-581b5a9bcd50.gif)<br>
 
 A fully functional port of the 1.3.2b ModLoader version of the Hanabi mod made by VIII. This port aims to recreate the original function of the mod while fixing any preexisting issues that came with it.
 
