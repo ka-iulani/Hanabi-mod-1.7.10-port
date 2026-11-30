@@ -1,0 +1,16 @@
+[
+{
+  "modid": "hanabi",
+  "name": "Hanabi",
+  "description": "Port of the 1.3.2 version of the Hanabi mod by VIII",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Ka'Iulani"],
+  "credits": "VIII/8MODS for creating the original mod",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
