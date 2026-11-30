@@ -323,6 +323,7 @@ public class ClientProxy extends ServerProxy
 		EntityHanabiFX entityHanabiFX = new EntityHanabiFX(theEntity.worldObj, theEntity.posX, theEntity.posY, theEntity.posZ, theEntity.motionX * 0.5, theEntity.motionY * 0.5, theEntity.motionZ * 0.5);
 		entityHanabiFX.setMaxAge(20);
 		entityHanabiFX.setParticleScale(1.5f);
+		entityHanabiFX.setColor(16777198);
 		entityHanabiFX.setShrink(10);
 		Minecraft.getMinecraft().effectRenderer.addEffect(entityHanabiFX);
 	}
