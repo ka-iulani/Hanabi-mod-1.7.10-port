@@ -13,4 +13,4 @@ https://web.archive.org/web/20190715134410/https://forum.minecraftuser.jp/viewto
 # Description
 The mod adds 8 different kinds of fireworks all with their own unique effects. Compared to vanilla fireworks, these ones are much more expressive with their randomised patterns and heavy use of the game's particle system.
 # License
-The mod is licensed under the GNU LGPL v2.1 or later
+The mod is licensed under the GNU LGPL v2.1
