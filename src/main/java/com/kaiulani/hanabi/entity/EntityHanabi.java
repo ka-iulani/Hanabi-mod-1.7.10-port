@@ -35,7 +35,7 @@ public class EntityHanabi extends EntityHanabiBase
 		if(worldObj.isRemote)
 		{
 			double phi1, phi2, r2;
-			ClientProxy.playClientSound(this, "random.explode", 4f);
+			ClientProxy.hanabiExplode(this, "random.explode", 4f);
 
 			if (worldObj.rand.nextInt(5) == 0)
 			{

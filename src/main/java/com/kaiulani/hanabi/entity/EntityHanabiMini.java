@@ -69,7 +69,7 @@ public class EntityHanabiMini extends EntityThrowable
 
 	private void explode()
 	{
-		ClientProxy.playClientSound(this, "random.eat", 4f);
+		ClientProxy.hanabiExplode(this, "random.eat", 4f);
 		Hanabi.proxy.generateMiniHanabiParticles(this, particleColor);
 	}
 

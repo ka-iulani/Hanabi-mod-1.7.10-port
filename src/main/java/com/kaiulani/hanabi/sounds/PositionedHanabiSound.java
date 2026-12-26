@@ -1,4 +1,4 @@
-package com.kaiulani.hanabi.sound;
+package com.kaiulani.hanabi.sounds;
 
 import net.minecraft.client.audio.PositionedSound;
 import net.minecraft.entity.Entity;

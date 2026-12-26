@@ -35,7 +35,7 @@ public class EntityHanabiSenrin extends EntityHanabiBase
 	@Override
 	protected void explode()
 	{
-		ClientProxy.playClientSound(this, "random.explode", 8f);
+		ClientProxy.hanabiExplode(this, "random.explode", 8f);
 
 		double phi1, phi2;
 		double r = 0.2;

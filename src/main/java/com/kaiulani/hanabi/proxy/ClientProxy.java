@@ -18,7 +18,7 @@ import com.kaiulani.hanabi.entity.fx.EntityHanabiFX;
 import com.kaiulani.hanabi.entity.fx.EntityHanabiKamuraFX;
 import com.kaiulani.hanabi.entity.fx.EntityHanabiNoboriFX;
 import com.kaiulani.hanabi.item.ItemHanabi;
-import com.kaiulani.hanabi.sound.PositionedHanabiSound;
+import com.kaiulani.hanabi.sounds.PositionedHanabiSound;
 
 import cpw.mods.fml.client.registry.RenderingRegistry;
 
@@ -38,9 +38,14 @@ public class ClientProxy extends ServerProxy
 		RenderingRegistry.registerEntityRenderingHandler(EntityHanabiSenrinChild.class, new RenderSnowball(new ItemHanabi()));
 	}
 
-	public static void playClientSound(Entity theEntity, String resourceLocation, float volume)
+	public static void hanabiExplode(Entity theEntity, String resourceLocation, float volume)
 	{
 		Minecraft.getMinecraft().getSoundHandler().playSound(new PositionedHanabiSound(theEntity, new ResourceLocation(resourceLocation), volume, (1.0f + (theEntity.worldObj.rand.nextFloat() - theEntity.worldObj.rand.nextFloat()) * 0.2f) * 0.7f));
+	}
+	
+	public static void hanabiExplode(Entity theEntity, String resourceLocation, float volume, float pitch)
+	{
+		Minecraft.getMinecraft().getSoundHandler().playSound(new PositionedHanabiSound(theEntity, new ResourceLocation(resourceLocation), volume, pitch));
 	}
 
 	@Override

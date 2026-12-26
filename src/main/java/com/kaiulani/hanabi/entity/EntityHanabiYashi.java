@@ -34,7 +34,7 @@ public class EntityHanabiYashi extends EntityHanabiBase
 	@Override
 	protected void explode()
 	{
-		ClientProxy.playClientSound(this, "random.explode", 3f);
+		ClientProxy.hanabiExplode(this, "random.explode", 3f);
 		color = getRandomColor();
 		if (worldObj.rand.nextInt(2) == 0)
 		{

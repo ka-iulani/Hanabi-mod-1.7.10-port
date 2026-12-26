@@ -34,7 +34,7 @@ public class EntityHanabiRing extends EntityHanabiBase
 	@Override
 	protected void explode()
 	{
-		ClientProxy.playClientSound(this, "random.explode", 2f);
+		ClientProxy.hanabiExplode(this, "random.explode", 2f);
 		color = color2 = getRandomColor();
 		Hanabi.proxy.generateHanabiRingParticles(this, color, color2);
 	}

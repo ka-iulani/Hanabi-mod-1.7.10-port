@@ -27,9 +27,9 @@ public class EntityHanabiFX extends EntityHanabiBaseFX
 		shrink = true;
 	}
 
-	public void setAfterColor(int particleColorChangeTime, int particleColorChangeFinishTime, int particleAfterColor)
+	public void setAfterColor(int particleColorChangeStartTime, int particleColorChangeFinishTime, int particleAfterColor)
 	{
-		particleColorAge = particleMaxAge - particleColorChangeTime;
+		particleColorAge = particleMaxAge - particleColorChangeStartTime;
 		particleColorFinishAge = particleMaxAge - particleColorChangeFinishTime;
 		this.particleAfterColor = particleAfterColor;
 		change = true;
@@ -58,7 +58,7 @@ public class EntityHanabiFX extends EntityHanabiBaseFX
 			}
 			else
 			{
-				setParticleColor(this.particleAfterColor);
+				setColor(particleAfterColor);
 			}
 		}
 		if (kira && particleAge >= particleKiraAge)
