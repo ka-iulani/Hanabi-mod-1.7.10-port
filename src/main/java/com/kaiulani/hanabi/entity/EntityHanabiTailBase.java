@@ -33,7 +33,7 @@ public abstract class EntityHanabiTailBase extends Entity
 		prevPosX = posX;
 		prevPosY = posY;
 		prevPosZ = posZ;
-		tail(worldObj, posX, posY, posZ, motionX, motionY, motionZ);
+		tail();
 		if (entityAge++ >= entityMaxAge)
 		{
 			setDead();
@@ -45,16 +45,16 @@ public abstract class EntityHanabiTailBase extends Entity
 		motionZ *= 0.98;
 	}
 
-	public abstract void tail(World p1, double p2, double p3, double p4, double p5, double p6, double p7);
+	public abstract void tail();
 
-	public void setGravity(final float par1)
+	public void setGravity(float entityGravity)
 	{
-		entityGravity = par1;
+		this.entityGravity = entityGravity;
 	}
 
-	public void setMaxAge(final int par1)
+	public void setMaxAge(int entityMaxAge)
 	{
-		entityMaxAge = par1;
+		this.entityMaxAge = entityMaxAge;
 	}
 
 	public int getMaxAge()

@@ -38,35 +38,35 @@ public class EntityHanabiSenrin extends EntityHanabiBase
 		ClientProxy.hanabiExplode(this, "random.explode", 8f);
 
 		double phi1, phi2;
-		double r = 0.2;
+		double radius = 0.2;
 
 		for (int i = 0; i < 5; i++)
 		{
 			phi1 = Math.PI * worldObj.rand.nextDouble() * 2.0;
 			phi2 = Math.PI * worldObj.rand.nextDouble() * 2.0;
-			EntityHanabiSenrinChild entityHanabiSenrinChild = new EntityHanabiSenrinChild(worldObj, posX, posY, posZ, r * Math.cos(phi1) * Math.sin(phi2), r * Math.sin(phi1), r * Math.cos(phi1) * Math.cos(phi2));
+			EntityHanabiSenrinChild entityHanabiSenrinChild = new EntityHanabiSenrinChild(worldObj, posX, posY, posZ, radius * Math.cos(phi1) * Math.sin(phi2), radius * Math.sin(phi1), radius * Math.cos(phi1) * Math.cos(phi2));
 			entityHanabiSenrinChild.color = getRandomColor();
 			worldObj.spawnEntityInWorld(entityHanabiSenrinChild);
 		}
 
-		r = 0.4;
+		radius = 0.4;
 
-		for (int j = 0; j < 10; j++)
+		for (int i = 0; i < 10; i++)
 		{
 			phi1 = Math.PI * worldObj.rand.nextDouble() * 2.0;
 			phi2 = Math.PI * worldObj.rand.nextDouble() * 2.0;
-			EntityHanabiSenrinChild entityHanabiSenrinChild = new EntityHanabiSenrinChild(worldObj, posX, posY, posZ, r * Math.cos(phi1) * Math.sin(phi2), r * Math.sin(phi1), r * Math.cos(phi1) * Math.cos(phi2));
+			EntityHanabiSenrinChild entityHanabiSenrinChild = new EntityHanabiSenrinChild(worldObj, posX, posY, posZ, radius * Math.cos(phi1) * Math.sin(phi2), radius * Math.sin(phi1), radius * Math.cos(phi1) * Math.cos(phi2));
 			entityHanabiSenrinChild.color = getRandomColor();
 			worldObj.spawnEntityInWorld(entityHanabiSenrinChild);
 		}
 
-		r = 0.8;
+		radius = 0.8;
 
-		for (int k = 0; k < 20; k++)
+		for (int i = 0; i < 20; i++)
 		{
 			phi1 = Math.PI * worldObj.rand.nextDouble() * 2.0;
 			phi2 = Math.PI * worldObj.rand.nextDouble() * 2.0;
-			EntityHanabiSenrinChild entityHanabiSenrinChild = new EntityHanabiSenrinChild(worldObj, posX, posY, posZ, r * Math.cos(phi1) * Math.sin(phi2), r * Math.sin(phi1), r * Math.cos(phi1) * Math.cos(phi2));
+			EntityHanabiSenrinChild entityHanabiSenrinChild = new EntityHanabiSenrinChild(worldObj, posX, posY, posZ, radius * Math.cos(phi1) * Math.sin(phi2), radius * Math.sin(phi1), radius * Math.cos(phi1) * Math.cos(phi2));
 			entityHanabiSenrinChild.color = getRandomColor();
 			worldObj.spawnEntityInWorld(entityHanabiSenrinChild);
 		}

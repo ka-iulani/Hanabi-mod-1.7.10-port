@@ -9,12 +9,12 @@ import net.minecraft.world.World;
 
 public class EntityHanabiTailYashi extends EntityHanabiTailBase
 {
-	public EntityHanabiTailYashi(World p_i1582_1_, double par2, double par4, double par6, double par8, double par10, double par12)
+	public EntityHanabiTailYashi(World p_i1582_1_, double p_i1582_2_, double p_i1582_4_, double p_i1582_6_, double p_i1582_8_, double p_i1582_10_, double p_i1582_12_)
 	{
-		super(p_i1582_1_, par2, par4, par6, par8, par10, par12);
+		super(p_i1582_1_, p_i1582_2_, p_i1582_4_, p_i1582_6_, p_i1582_8_, p_i1582_10_, p_i1582_12_);
 	}
 	
-	public void tail(final World par2, final double par3, final double par5, final double par7, final double par9, final double par11, final double par13)
+	public void tail()
 	{
 		Hanabi.proxy.generateHanabiTailYashiParticles(this);
     }

@@ -34,37 +34,37 @@ public class EntityHanabi extends EntityHanabiBase
 	{
 		if(worldObj.isRemote)
 		{
-			double phi1, phi2, r2;
+			double phi1, phi2, radius;
 			ClientProxy.hanabiExplode(this, "random.explode", 4f);
 
 			if (worldObj.rand.nextInt(5) == 0)
 			{
-				r2 = 0.3;
-				for (int i = 0; i < 10; ++i)
+				radius = 0.3;
+				for (int i = 0; i < 10; i++)
 				{
 					phi1 = Math.PI * worldObj.rand.nextDouble() * 2;
 					phi2 = Math.PI * worldObj.rand.nextDouble() * 2;
-					EntityHanabiMini entityHanabiMini = new EntityHanabiMini(worldObj, posX, posY, posZ, r2 * Math.cos(phi1) * Math.sin(phi2), r2 * Math.sin(phi1), r2 * Math.cos(phi1) * Math.cos(phi2));
+					EntityHanabiMini entityHanabiMini = new EntityHanabiMini(worldObj, posX, posY, posZ, radius * Math.cos(phi1) * Math.sin(phi2), radius * Math.sin(phi1), radius * Math.cos(phi1) * Math.cos(phi2));
 					worldObj.spawnEntityInWorld(entityHanabiMini);
 				}
 			}
 
-			r2 = 0.5;
+			radius = 0.5;
 			int color = getRandomColor();
-			Hanabi.proxy.generateHanabiParticles1(this, getRandomColor(), color, r2);
+			Hanabi.proxy.generateHanabiParticles1(this, getRandomColor(), color, radius);
 
-			double phi1A = Math.PI * worldObj.rand.nextDouble() * 2;
-			for (int k = 0; k < 6; ++k)
+			double orientation = Math.PI * worldObj.rand.nextDouble() * 2;
+			for (int i = 0; i < 6; i++)
 			{
-				phi1 = Math.PI * (k / 6f) * 2;
-				phi2 = phi1A;
-				EntityHanabiTailYashi entityHanabiTailYashi = new EntityHanabiTailYashi(worldObj, posX, posY, posZ, r2 * Math.cos(phi1) * Math.sin(phi2), r2 * Math.sin(phi1), r2 * Math.cos(phi1) * Math.cos(phi2));
+				phi1 = Math.PI * (i / 6f) * 2;
+				phi2 = orientation;
+				EntityHanabiTailYashi entityHanabiTailYashi = new EntityHanabiTailYashi(worldObj, posX, posY, posZ, radius * Math.cos(phi1) * Math.sin(phi2), radius * Math.sin(phi1), radius * Math.cos(phi1) * Math.cos(phi2));
 				worldObj.spawnEntityInWorld(entityHanabiTailYashi);
 			}
 
-			r2 = 0.2;
+			radius = 0.2;
 			int color2 = 0xFF00FF;
-			Hanabi.proxy.generateHanabiParticles2(this, color2, color, r2);
+			Hanabi.proxy.generateHanabiParticles2(this, color2, color, radius);
 		}
 	}
 }
