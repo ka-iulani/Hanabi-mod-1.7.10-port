@@ -112,13 +112,14 @@ public class Hanabi
 		//Proxy, TileEntity, entity, GUI and Packet Registering
 		GameRegistry.addRecipe(new ItemStack(itemHanabi, 1), new Object[]{"psf", "sgs", "psp", 'f', itemFuse, 'p', Items.paper, 'g', Items.gunpowder, 's', Items.glowstone_dust});
 		GameRegistry.addShapelessRecipe(new ItemStack(itemFuse, 1), new Object[]{new ItemStack(Items.string, 1), new ItemStack(Items.gunpowder, 1)});
-		GameRegistry.addShapelessRecipe(new ItemStack(itemHanabi), new Object[]{new ItemStack(itemHanabiSenrin)});
+		GameRegistry.addShapelessRecipe(new ItemStack(itemHanabi), new Object[]{new ItemStack(itemHanabiDosei)});
 		GameRegistry.addShapelessRecipe(new ItemStack(itemHanabiYashi), new Object[]{new ItemStack(itemHanabiRing)});
 		GameRegistry.addShapelessRecipe(new ItemStack(itemHanabiRing), new Object[]{new ItemStack(itemHanabiHirawari)});
 		GameRegistry.addShapelessRecipe(new ItemStack(itemHanabiYaeshin), new Object[]{new ItemStack(itemHanabiKamuro)});
 		GameRegistry.addShapelessRecipe(new ItemStack(itemHanabiKamuro), new Object[]{new ItemStack(itemHanabiYashi)});
 		GameRegistry.addShapelessRecipe(new ItemStack(itemHanabiHirawari), new Object[]{new ItemStack(itemHanabi)});
 		GameRegistry.addShapelessRecipe(new ItemStack(itemHanabiSenrin), new Object[]{new ItemStack(itemHanabiYaeshin)});
+		GameRegistry.addShapelessRecipe(new ItemStack(itemHanabiDosei), new Object[]{new ItemStack(itemHanabiSenrin)});
 		EntityRegistry.registerModEntity(EntityHanabi.class, "hanabi", 0, this, 80, 1, true);
 		EntityRegistry.registerModEntity(EntityHanabiMini.class, "hanabimini", 1, this, 80, 1, true);
 		EntityRegistry.registerModEntity(EntityHanabiYashi.class, "hanabiyashi", 2, this, 80, 1, true);
