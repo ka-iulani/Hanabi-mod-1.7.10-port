@@ -28,7 +28,7 @@ public class EntityHanabiRing extends EntityHanabiBase
 	@Override
 	protected void nobori()
 	{
-		Hanabi.proxy.generateHanabiNoboriExtraParametersParticles(this, 16777198);
+		Hanabi.proxy.generateHanabiNoboriExtraParametersParticles(this, 0xFFFFEE);
 	}
 
 	@Override
@@ -37,34 +37,5 @@ public class EntityHanabiRing extends EntityHanabiBase
 		ClientProxy.hanabiExplode(this, "random.explode", 2f);
 		color = color2 = getRandomColor();
 		Hanabi.proxy.generateHanabiRingParticles(this, color, color2);
-	}
-
-	@Override
-	protected int getRandomColor()
-	{
-		switch (worldObj.rand.nextInt(7) + 1)
-		{
-		case 1:
-			color = 16711680;
-			break;
-		case 2:
-			color = 65280;
-			break;
-		case 3:
-			color = 255;
-			break;
-		case 4:
-			color = 16776960;
-			break;
-		case 5:
-			color = 65535;
-			break;
-		case 6:
-			color = 16711935;
-			break;
-		default:
-			color = 16777215;
-		}
-		return color;
 	}
 }

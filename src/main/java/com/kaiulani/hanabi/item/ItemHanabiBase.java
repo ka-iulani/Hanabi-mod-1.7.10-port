@@ -35,5 +35,5 @@ public abstract class ItemHanabiBase extends Item
 		return 1;
 	}
 
-	public abstract Entity createEntityHanabi(ItemStack p0, World p1, EntityPlayer p2);
+	public abstract Entity createEntityHanabi(ItemStack itemStack, World world, EntityPlayer entityPlayer);
 }

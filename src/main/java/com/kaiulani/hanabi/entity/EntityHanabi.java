@@ -63,7 +63,7 @@ public class EntityHanabi extends EntityHanabiBase
 			}
 
 			r2 = 0.2;
-			int color2 = 16711935;
+			int color2 = 0xFF00FF;
 			Hanabi.proxy.generateHanabiParticles2(this, color2, color, r2);
 		}
 	}

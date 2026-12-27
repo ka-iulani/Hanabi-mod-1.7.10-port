@@ -17,20 +17,20 @@ public class EntityHanabiMini extends EntityThrowable
 		super(p_i1776_1_);
 		entityAge = 0;
 		entityMaxAge = 20 + p_i1776_1_.rand.nextInt(5);
-		particleColor = 16776960;
+		particleColor = 0xFFFF00;
 	}
 
 	public EntityHanabiMini(World p_i1777_1_, EntityLivingBase p_i1777_2_)
 	{
-		this(p_i1777_1_, p_i1777_2_, 16776960);
+		this(p_i1777_1_, p_i1777_2_, 0xFFFF00);
 	}
 
-	public EntityHanabiMini(World p_i1778_1_, EntityLivingBase p_i1777_2_, int par3)
+	public EntityHanabiMini(World p_i1778_1_, EntityLivingBase p_i1777_2_, int particleColor)
 	{
 		super(p_i1778_1_, p_i1777_2_);
 		entityAge = 0;
 		entityMaxAge = 20 + p_i1778_1_.rand.nextInt(5);
-		particleColor = par3;
+		this.particleColor = particleColor;
 	}
 
 	public EntityHanabiMini(World p_i1775_1_, double p_i1775_2_, double p_i1775_4_, double p_i1775_6_)
@@ -38,12 +38,12 @@ public class EntityHanabiMini extends EntityThrowable
 		super(p_i1775_1_, p_i1775_2_, p_i1775_4_, p_i1775_6_);
 		entityAge = 0;
 		entityMaxAge = 20 + p_i1775_1_.rand.nextInt(5);
-		particleColor = 16776960;
+		particleColor = 0xFFFF00;
 	}
 
 	public EntityHanabiMini(World p_i1778_1_, double p_i1778_2_, double p_i1778_4_, double p_i1778_6_, double p_i1778_8_, double p_i1778_10_, double p_i1778_12_)
 	{
-		this(p_i1778_1_, p_i1778_2_, p_i1778_4_, p_i1778_6_, p_i1778_8_, p_i1778_10_, p_i1778_12_, 16776960);
+		this(p_i1778_1_, p_i1778_2_, p_i1778_4_, p_i1778_6_, p_i1778_8_, p_i1778_10_, p_i1778_12_, 0xFFFF00);
 	}
 
 	public EntityHanabiMini(World p_i1778_1_, double p_i1778_2_, double p_i1778_4_, double p_i1778_6_, double p_i1778_8_, double p_i1778_10_, double p_i1778_12_, int p_i1778_14_)

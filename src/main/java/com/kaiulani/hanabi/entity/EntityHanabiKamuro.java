@@ -28,7 +28,7 @@ public class EntityHanabiKamuro extends EntityHanabiBase
 	@Override
 	protected void nobori()
 	{
-		Hanabi.proxy.generateHanabiNoboriExtraParametersParticles(this, 16777198);
+		Hanabi.proxy.generateHanabiNoboriExtraParametersParticles(this, 0xFFFFEE);
 	}
 
 	@Override
@@ -37,11 +37,11 @@ public class EntityHanabiKamuro extends EntityHanabiBase
 		ClientProxy.hanabiExplode(this, "random.explode", 2f);
 		if (worldObj.rand.nextInt(2) == 0)
 		{
-			color = 16766720;
+			color = 0xFFD700;
 		}
 		else
 		{
-			color = 12632256;
+			color = 0xC0C0C0;
 		}
 		Hanabi.proxy.generateHanabiKamuroParticles(this, color);
 	}

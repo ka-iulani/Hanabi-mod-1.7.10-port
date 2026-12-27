@@ -6,6 +6,7 @@ import net.minecraft.entity.Entity;
 import net.minecraft.util.ResourceLocation;
 
 import com.kaiulani.hanabi.entity.EntityHanabi;
+import com.kaiulani.hanabi.entity.EntityHanabiDosei;
 import com.kaiulani.hanabi.entity.EntityHanabiHirawari;
 import com.kaiulani.hanabi.entity.EntityHanabiKamuro;
 import com.kaiulani.hanabi.entity.EntityHanabiMini;
@@ -36,13 +37,14 @@ public class ClientProxy extends ServerProxy
 		RenderingRegistry.registerEntityRenderingHandler(EntityHanabiHirawari.class, new RenderSnowball(new ItemHanabi()));
 		RenderingRegistry.registerEntityRenderingHandler(EntityHanabiSenrin.class, new RenderSnowball(new ItemHanabi()));
 		RenderingRegistry.registerEntityRenderingHandler(EntityHanabiSenrinChild.class, new RenderSnowball(new ItemHanabi()));
+		RenderingRegistry.registerEntityRenderingHandler(EntityHanabiDosei.class, new RenderSnowball(new ItemHanabi()));
 	}
 
 	public static void hanabiExplode(Entity theEntity, String resourceLocation, float volume)
 	{
 		Minecraft.getMinecraft().getSoundHandler().playSound(new PositionedHanabiSound(theEntity, new ResourceLocation(resourceLocation), volume, (1.0f + (theEntity.worldObj.rand.nextFloat() - theEntity.worldObj.rand.nextFloat()) * 0.2f) * 0.7f));
 	}
-	
+
 	public static void hanabiExplode(Entity theEntity, String resourceLocation, float volume, float pitch)
 	{
 		Minecraft.getMinecraft().getSoundHandler().playSound(new PositionedHanabiSound(theEntity, new ResourceLocation(resourceLocation), volume, pitch));
@@ -72,7 +74,7 @@ public class ClientProxy extends ServerProxy
 		EntityHanabiFX entityHanabiFX = new EntityHanabiFX(theEntity.worldObj, theEntity.posX, theEntity.posY, theEntity.posZ, theEntity.motionX, theEntity.motionY, theEntity.motionZ);
 		entityHanabiFX.setMaxAge(10);
 		entityHanabiFX.setParticleScale(1.0f);
-		entityHanabiFX.setColor(16766720);
+		entityHanabiFX.setColor(0xFFD700);
 		entityHanabiFX.setKira(10);
 		entityHanabiFX.setShrink(10);
 		Minecraft.getMinecraft().effectRenderer.addEffect(entityHanabiFX);
@@ -81,7 +83,7 @@ public class ClientProxy extends ServerProxy
 	@Override
 	public void generateHanabiParticles1(Entity theEntity, int color, int color2, double r2)
 	{
-		for (int j = 0; j < 120; ++j)
+		for (int i = 0; i < 120; ++i)
 		{
 			double phi3 = Math.PI * theEntity.worldObj.rand.nextDouble() * 2.0;
 			double phi4 = Math.PI * theEntity.worldObj.rand.nextDouble() * 2.0;
@@ -182,7 +184,7 @@ public class ClientProxy extends ServerProxy
 			double phi2 = Math.PI * theEntity.worldObj.rand.nextDouble() * 2.0;
 			EntityHanabiFX entityHanabiFX = new EntityHanabiFX(theEntity.worldObj, theEntity.posX, theEntity.posY, theEntity.posZ, r * Math.cos(phi1) * Math.sin(phi2), r * Math.sin(phi1), r * Math.cos(phi1) * Math.cos(phi2));
 			entityHanabiFX.setMaxAge(40 + theEntity.worldObj.rand.nextInt(4));
-			entityHanabiFX.setColor(16776960);
+			entityHanabiFX.setColor(0xFFFF00);
 			entityHanabiFX.setShrink(5);
 			Minecraft.getMinecraft().effectRenderer.addEffect(entityHanabiFX);
 		}
@@ -195,7 +197,7 @@ public class ClientProxy extends ServerProxy
 			double phi2 = Math.PI * theEntity.worldObj.rand.nextDouble() * 2.0;
 			EntityHanabiFX entityHanabiFX = new EntityHanabiFX(theEntity.worldObj, theEntity.posX, theEntity.posY, theEntity.posZ, r * Math.cos(phi1) * Math.sin(phi2), r * Math.sin(phi1), r * Math.cos(phi1) * Math.cos(phi2));
 			entityHanabiFX.setMaxAge(40 + theEntity.worldObj.rand.nextInt(4));
-			entityHanabiFX.setColor(255);
+			entityHanabiFX.setColor(0x0000FF);
 			entityHanabiFX.setShrink(10);
 			Minecraft.getMinecraft().effectRenderer.addEffect(entityHanabiFX);
 		}
@@ -208,10 +210,10 @@ public class ClientProxy extends ServerProxy
 			double phi2 = Math.PI * theEntity.worldObj.rand.nextDouble() * 2.0;
 			EntityHanabiFX entityHanabiFX = new EntityHanabiFX(theEntity.worldObj, theEntity.posX, theEntity.posY, theEntity.posZ, r * Math.cos(phi1) * Math.sin(phi2), r * Math.sin(phi1), r * Math.cos(phi1) * Math.cos(phi2));
 			entityHanabiFX.setMaxAge(60 + theEntity.worldObj.rand.nextInt(6));
-			entityHanabiFX.setColor(16711680);
+			entityHanabiFX.setColor(0xFF0000);
 			entityHanabiFX.setShrink(5);
 			entityHanabiFX.setKira(15);
-			entityHanabiFX.setAfterColor(20, 15, 65280);
+			entityHanabiFX.setAfterColor(20, 15, 0x00FF00);
 			Minecraft.getMinecraft().effectRenderer.addEffect(entityHanabiFX);
 		}
 
@@ -229,8 +231,8 @@ public class ClientProxy extends ServerProxy
 				double phi2r = phi2 + theEntity.worldObj.rand.nextDouble() * 0.3;
 				EntityHanabiFX entityHanabiFX = new EntityHanabiFX(theEntity.worldObj, theEntity.posX, theEntity.posY, theEntity.posZ, r * Math.cos(phi1r) * Math.sin(phi2r), r * Math.sin(phi1r), r * Math.cos(phi1r) * Math.cos(phi2r));
 				entityHanabiFX.setMaxAge(40);
-				entityHanabiFX.setColor(13882323);
-				entityHanabiFX.setTail(16753920);
+				entityHanabiFX.setColor(0xD3D3D3);
+				entityHanabiFX.setTail(0xFFA500);
 				entityHanabiFX.setKira(10);
 				entityHanabiFX.setShrink(5);
 				Minecraft.getMinecraft().effectRenderer.addEffect(entityHanabiFX);
@@ -279,6 +281,37 @@ public class ClientProxy extends ServerProxy
 		}
 	}
 
+	public void generateHanabiDoseiParticles(Entity theEntity, int color, int color2, int color3)
+	{
+		double r = 0.3;
+		double phi2 = Math.PI * theEntity.worldObj.rand.nextDouble() * 2.0;
+		
+		for (int i = 0; i < 40; i++)
+		{
+			double phi1 = Math.PI * (i / 40.0F) * 2.0;
+			EntityHanabiFX entityHanabiFX = new EntityHanabiFX(theEntity.worldObj, theEntity.posX, theEntity.posY, theEntity.posZ, r * Math.cos(phi1) * Math.sin(phi2), r * Math.sin(phi1), r * Math.cos(phi1) * Math.cos(phi2));
+			entityHanabiFX.setColor(color);
+			entityHanabiFX.setKira(10);
+			entityHanabiFX.setShrink(5);
+			Minecraft.getMinecraft().effectRenderer.addEffect(entityHanabiFX);
+		}
+		
+		double r2 = 0.2;
+		
+		for (int var11 = 0; var11 < 80; var11++)
+		{
+			double phi1 = Math.PI * theEntity.worldObj.rand.nextDouble() * 2.0;
+			phi2 = Math.PI * theEntity.worldObj.rand.nextDouble() * 2.0;
+			EntityHanabiFX entityHanabiFX = new EntityHanabiFX(theEntity.worldObj, theEntity.posX, theEntity.posY, theEntity.posZ, r2 * Math.cos(phi1) * Math.sin(phi2), r2 * Math.sin(phi1), r2 * Math.cos(phi1) * Math.cos(phi2));
+			entityHanabiFX.setColor(color2);
+			entityHanabiFX.setShrink(5);
+			entityHanabiFX.setKira(10);
+			entityHanabiFX.setAfterColor(20, 15, color3);
+			entityHanabiFX.setParticleTextureIndex(6);
+			Minecraft.getMinecraft().effectRenderer.addEffect(entityHanabiFX);
+		}
+	}
+
 	@Override
 	public void generateHanabiSenrinChildParticles(Entity theEntity, int color)
 	{
@@ -317,7 +350,7 @@ public class ClientProxy extends ServerProxy
 		entityHanabiFX.setGravity(0.1F);
 		entityHanabiFX.setParticleScale(1.0F);
 		entityHanabiFX.setColor(particleTailColor);
-		entityHanabiFX.setAfterColor(10, 0, 0);
+		entityHanabiFX.setAfterColor(10, 0, 0x000000);
 		entityHanabiFX.setShrink(20);
 		Minecraft.getMinecraft().effectRenderer.addEffect(entityHanabiFX);
 	}
@@ -328,7 +361,7 @@ public class ClientProxy extends ServerProxy
 		EntityHanabiFX entityHanabiFX = new EntityHanabiFX(theEntity.worldObj, theEntity.posX, theEntity.posY, theEntity.posZ, theEntity.motionX * 0.5, theEntity.motionY * 0.5, theEntity.motionZ * 0.5);
 		entityHanabiFX.setMaxAge(20);
 		entityHanabiFX.setParticleScale(1.5f);
-		entityHanabiFX.setColor(16777198);
+		entityHanabiFX.setColor(0xFFFFEE);
 		entityHanabiFX.setShrink(10);
 		Minecraft.getMinecraft().effectRenderer.addEffect(entityHanabiFX);
 	}

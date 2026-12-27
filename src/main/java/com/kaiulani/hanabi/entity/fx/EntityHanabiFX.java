@@ -37,7 +37,7 @@ public class EntityHanabiFX extends EntityHanabiBaseFX
 
 	public void setTail()
 	{
-		particleTailColor = 16777198;
+		particleTailColor = 0xFFFFEE;
 		tail = true;
 	}
 
@@ -77,7 +77,7 @@ public class EntityHanabiFX extends EntityHanabiBaseFX
 
 	@Override
 	public void renderParticle(Tessellator p_70539_1_, float p_70539_2_, float p_70539_3_, float p_70539_4_, float p_70539_5_, float p_70539_6_, float p_70539_7_) {
-		if (!this.hidden)
+		if (!hidden)
 		{
 			super.renderParticle(p_70539_1_, p_70539_2_, p_70539_3_, p_70539_4_, p_70539_5_, p_70539_6_, p_70539_7_);
 		}

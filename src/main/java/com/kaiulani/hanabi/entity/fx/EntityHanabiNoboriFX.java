@@ -12,6 +12,6 @@ public class EntityHanabiNoboriFX extends EntityHanabiBaseFX
 		motionX = p_i1225_8_ * 0.5;
 		motionY = p_i1225_10_ * 0.5;
 		motionZ = p_i1225_12_ * 0.5;
-		setColor(16777198);
+		setColor(0xFFFFEE);
 	}
 }

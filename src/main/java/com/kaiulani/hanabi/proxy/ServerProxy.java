@@ -28,6 +28,8 @@ public class ServerProxy
 
 	public void generateHanabiHirawariParticles(Entity theEntity, int color, int color2) { }
 
+	public void generateHanabiDoseiParticles(Entity theEntity, int color, int color2, int color3) { }
+
 	public void generateHanabiSenrinChildParticles(Entity theEntity, int color) { }
 
 	public void generateHanabiParticleTail(Entity theEntity, int particleTailColor) { }

@@ -12,7 +12,7 @@ public class BehaviorHanabiMiniDispense extends BehaviorProjectileDispense
 	@Override
 	protected IProjectile getProjectileEntity(World p_82499_1_, IPosition p_82499_2_)
 	{
-		final EntityHanabiMini entityHanabiMini = new EntityHanabiMini(p_82499_1_, p_82499_2_.getX(), p_82499_2_.getY(), p_82499_2_.getZ());
+		EntityHanabiMini entityHanabiMini = new EntityHanabiMini(p_82499_1_, p_82499_2_.getX(), p_82499_2_.getY(), p_82499_2_.getZ());
 		return entityHanabiMini;
 	}
 

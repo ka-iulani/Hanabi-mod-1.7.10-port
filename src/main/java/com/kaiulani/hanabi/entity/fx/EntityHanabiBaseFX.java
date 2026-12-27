@@ -63,15 +63,15 @@ public class EntityHanabiBaseFX extends EntityFX
 	public void setParticleColor(int color)
 	{
 		particleRed = ((color & 0xFF0000) >> 16) / 255f;
-		particleGreen = ((color & 0xFF00) >> 8) / 255f;
-		particleBlue = (color & 0xFF) / 255f;
+		particleGreen = ((color & 0x00FF00) >> 8) / 255f;
+		particleBlue = (color & 0x0000FF) / 255f;
 	}
 
 	public void setParticleColor(int color1, int color2, float color3)
 	{
 		particleRed = margeParticleColor(((color1 & 0xFF0000) >> 16) / 255f, ((color2 & 0xFF0000) >> 16) / 255f, color3);
-		particleGreen = margeParticleColor(((color1 & 0xFF00) >> 8) / 255f, ((color2 & 0xFF00) >> 8) / 255f, color3);
-		particleBlue = margeParticleColor((color1 & 0xFF) / 255f, (color2 & 0xFF) / 255f, color3);
+		particleGreen = margeParticleColor(((color1 & 0x00FF00) >> 8) / 255f, ((color2 & 0x00FF00) >> 8) / 255f, color3);
+		particleBlue = margeParticleColor((color1 & 0x0000FF) / 255f, (color2 & 0x0000FF) / 255f, color3);
 	}
 
 	private float margeParticleColor(float color1, float color2, float color3)
@@ -99,7 +99,7 @@ public class EntityHanabiBaseFX extends EntityFX
 
 	public int getBrightnessForRender(float p_70070_1_)
 	{
-		return 15728880;
+		return 0xF000F0;
 	}
 
 	public float getBrightness(float p_70013_1_)

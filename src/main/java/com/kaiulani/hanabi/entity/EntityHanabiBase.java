@@ -71,25 +71,26 @@ public abstract class EntityHanabiBase extends EntityThrowable
 		switch (worldObj.rand.nextInt(7) + 1)
 		{
 		case 1:
-			color = 255;
+			color = 0x0000FF;
 			break;
 		case 2:
-			color = 65535;
+			color = 0x00FF00;
 			break;
 		case 3:
-			color = 65280;
+			color = 0x00FFFF;
 			break;
 		case 4:
-			color = 65535;
+			color = 0xFF0000;
 			break;
 		case 5:
-			color = 16711680;
+			color = 0xFF00FF;
 			break;
 		case 6:
-			color = 16711935;
+			color = 0xFFFF00;
 			break;
-		default:
-			color = 16777215;
+		case 7:
+			color = 0xFFFFFF;
+			break;
 		}
 		return color;
 	}

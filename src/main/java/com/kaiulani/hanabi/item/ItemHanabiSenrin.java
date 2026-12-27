@@ -16,8 +16,8 @@ public class ItemHanabiSenrin extends ItemHanabiBase
 	}
 
 	@Override
-	public Entity createEntityHanabi(ItemStack p0, World p1, EntityPlayer p2)
+	public Entity createEntityHanabi(ItemStack itemStack, World world, EntityPlayer entityPlayer)
 	{
-		return new EntityHanabiSenrin((p1), p2);
+		return new EntityHanabiSenrin(world, entityPlayer);
 	}
 }

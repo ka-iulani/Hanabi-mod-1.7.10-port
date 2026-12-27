@@ -7,6 +7,7 @@ import net.minecraft.item.ItemStack;
 import net.minecraftforge.common.MinecraftForge;
 
 import com.kaiulani.hanabi.dispenser.BehaviorHanabiDispense;
+import com.kaiulani.hanabi.dispenser.BehaviorHanabiDoseiDispense;
 import com.kaiulani.hanabi.dispenser.BehaviorHanabiHirawariDispense;
 import com.kaiulani.hanabi.dispenser.BehaviorHanabiKamuroDispense;
 import com.kaiulani.hanabi.dispenser.BehaviorHanabiMiniDispense;
@@ -15,6 +16,7 @@ import com.kaiulani.hanabi.dispenser.BehaviorHanabiSenrinDispense;
 import com.kaiulani.hanabi.dispenser.BehaviorHanabiYaeshinDispense;
 import com.kaiulani.hanabi.dispenser.BehaviorHanabiYashiDispense;
 import com.kaiulani.hanabi.entity.EntityHanabi;
+import com.kaiulani.hanabi.entity.EntityHanabiDosei;
 import com.kaiulani.hanabi.entity.EntityHanabiHirawari;
 import com.kaiulani.hanabi.entity.EntityHanabiKamuro;
 import com.kaiulani.hanabi.entity.EntityHanabiMini;
@@ -25,6 +27,7 @@ import com.kaiulani.hanabi.entity.EntityHanabiYaeshin;
 import com.kaiulani.hanabi.entity.EntityHanabiYashi;
 import com.kaiulani.hanabi.item.ItemFuse;
 import com.kaiulani.hanabi.item.ItemHanabi;
+import com.kaiulani.hanabi.item.ItemHanabiDosei;
 import com.kaiulani.hanabi.item.ItemHanabiHirawari;
 import com.kaiulani.hanabi.item.ItemHanabiKamuro;
 import com.kaiulani.hanabi.item.ItemHanabiMini;
@@ -65,6 +68,7 @@ public class Hanabi
 	public static Item itemHanabiKamuro;
 	public static Item itemHanabiHirawari;
 	public static Item itemHanabiSenrin;
+	public static Item itemHanabiDosei;
 
 	@EventHandler
 	public void preInit(FMLPreInitializationEvent event)
@@ -80,6 +84,7 @@ public class Hanabi
 		itemHanabiKamuro = new ItemHanabiKamuro().setUnlocalizedName("HanabiKamuro").setTextureName("hanabi:hanabi");
 		itemHanabiHirawari = new ItemHanabiHirawari().setUnlocalizedName("HanabiHirawari").setTextureName("hanabi:hanabi");
 		itemHanabiSenrin = new ItemHanabiSenrin().setUnlocalizedName("HanabiSenrin").setTextureName("hanabi:hanabi");
+		itemHanabiDosei = new ItemHanabiDosei().setUnlocalizedName("HanabiDosei").setTextureName("hanabi:hanabi");
 		GameRegistry.registerItem(itemFuse, itemFuse.getUnlocalizedName().substring(5));
 		GameRegistry.registerItem(itemHanabi, itemHanabi.getUnlocalizedName().substring(5));
 		GameRegistry.registerItem(itemHanabiMini, itemHanabiMini.getUnlocalizedName().substring(5));
@@ -89,6 +94,7 @@ public class Hanabi
 		GameRegistry.registerItem(itemHanabiKamuro, itemHanabiKamuro.getUnlocalizedName().substring(5));
 		GameRegistry.registerItem(itemHanabiHirawari, itemHanabiHirawari.getUnlocalizedName().substring(5));
 		GameRegistry.registerItem(itemHanabiSenrin, itemHanabiSenrin.getUnlocalizedName().substring(5));
+		GameRegistry.registerItem(itemHanabiDosei, itemHanabiDosei.getUnlocalizedName().substring(5));
 		BlockDispenser.dispenseBehaviorRegistry.putObject(itemHanabi,new BehaviorHanabiDispense());
 		BlockDispenser.dispenseBehaviorRegistry.putObject(itemHanabiMini,new BehaviorHanabiMiniDispense());
 		BlockDispenser.dispenseBehaviorRegistry.putObject(itemHanabiYashi,new BehaviorHanabiYashiDispense());
@@ -97,6 +103,7 @@ public class Hanabi
 		BlockDispenser.dispenseBehaviorRegistry.putObject(itemHanabiKamuro,new BehaviorHanabiKamuroDispense());
 		BlockDispenser.dispenseBehaviorRegistry.putObject(itemHanabiHirawari,new BehaviorHanabiHirawariDispense());
 		BlockDispenser.dispenseBehaviorRegistry.putObject(itemHanabiSenrin,new BehaviorHanabiSenrinDispense());
+		BlockDispenser.dispenseBehaviorRegistry.putObject(itemHanabiDosei,new BehaviorHanabiDoseiDispense());
 	}
 
 	@EventHandler
@@ -121,6 +128,7 @@ public class Hanabi
 		EntityRegistry.registerModEntity(EntityHanabiHirawari.class, "hanabihirawari", 6, this, 80, 1, true);
 		EntityRegistry.registerModEntity(EntityHanabiSenrin.class, "hanabisenrin", 7, this, 80, 1, true);
 		EntityRegistry.registerModEntity(EntityHanabiSenrinChild.class, "hanabisenrinchild", 8, this, 80, 1, true);
+		EntityRegistry.registerModEntity(EntityHanabiDosei.class, "hanabidosei", 9, this, 80, 1, true);
 		proxy.init();
 	}
 

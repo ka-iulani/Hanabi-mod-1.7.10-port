@@ -78,13 +78,14 @@ public class EntityHanabiSenrin extends EntityHanabiBase
 		switch (worldObj.rand.nextInt(3) + 1)
 		{
 		case 1:
-			color = 16711680;
+			color = 0xFF0000;
 			break;
 		case 2:
-			color = 65280;
+			color = 0x00FF00;
 			break;
-		default:
-			color = 255;
+		case 3:
+			color = 0x0000FF;
+			break;
 		}
 		return color;
 	}
