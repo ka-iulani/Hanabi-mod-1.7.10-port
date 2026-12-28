@@ -8,7 +8,7 @@ public class ItemFuse extends Item
 	public ItemFuse()
 	{
 		super();
-		this.setCreativeTab(CreativeTabs.tabMisc);
+		this.setCreativeTab(CreativeTabs.tabMaterials);
 	}
 
 	public int setHasSubtypes(int par1, int par2)
